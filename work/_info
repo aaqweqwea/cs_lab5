@@ -1,0 +1,37 @@
+m255
+K3
+13
+cModel Technology
+dD:\ModelSim\modelsim_ase\examples\Lab4_Zaviruha
+vmux8_en
+I7GkU<gU=WIfll?eaMRG5Z2
+V>7Yo6VkXPN>JN6J;VT@R50
+Z0 dD:\ModelSim\modelsim_ase\examples\Lab5_Zaviruha
+w1778410642
+8D:/ModelSim/modelsim_ase/examples/Lab5_Zaviruha/mux8_en.v
+FD:/ModelSim/modelsim_ase/examples/Lab5_Zaviruha/mux8_en.v
+L0 1
+Z1 OV;L;6.5b;42
+r1
+31
+Z2 !s102 -nocovercells
+Z3 o-work work -nocovercells -O0
+!s100 HDG;Zj;GHEXn];a[NiBYc0
+!s85 0
+!s101 -O0
+vtest_mux8_en
+!s100 Gn`1D;j6m1=LVdzc^JeCS1
+IAH8OIaiAnc;ddII]TFNBZ0
+VHjmI@1Ff]8XKGh;1oAH5F1
+Z4 dD:\ModelSim\modelsim_ase\examples\Lab5_Zaviruha
+w1778410649
+8D:/ModelSim/modelsim_ase/examples/Lab5_Zaviruha/test_mux8_en.v
+FD:/ModelSim/modelsim_ase/examples/Lab5_Zaviruha/test_mux8_en.v
+L0 3
+R1
+r1
+!s85 0
+31
+!s101 -O0
+R2
+R3
